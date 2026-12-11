@@ -11,12 +11,13 @@
 
 ```
 
-- STEP 4 の apply の最後の行：
-- STEP 4 の `cloudfront_distribution_id`：
-- STEP 5 のログイン前の API の結果（`curl` の 1 行目）：
+- STEP 4 の apply の最後の行：Apply complete! Resources: 36 added, 0 changed, 0 destroyed.
+- STEP 4 の `cloudfront_distribution_id`："EP7SHLJP2CMSW"
+- STEP 5 のログイン前の API の結果（`curl` の 1 行目）：option : blank argument where content is expected
 - STEP 5 の Lambda のログ（STEP 5 の手順 7 のコマンドで表示された行）：
 
-```text
+```Bedrock response: {"output": {"message": {"content": [{"text": "りんごの色は、一般的に赤、青、緑などがあります。品種によって色が異なり、日本では「紅玉（こうぎょく）」や「サンふじ」のような赤い品種が多く知られています。また、青や黄色など他の色の品種も存在します。\n\nLoRA（Low-Rank Adaptation）とは、大規模言語モデル（LLM）の効率的な適応方法の一つです。従来のLLMは、新しいタスクやデータセットに適応させるためには、モデル全体を再訓練する必要がありましたが、LoRAはモデルの低ランク近似を用いて、高速で少量のパラメータ調整を行うことで適応を実現します。これにより、計算コストやリソースを大幅に削減しつつ、高性能な適応モデルを構築することが可能になります。LoRAは、特にパラメータの少ない適応学習や、少数データでの微調整に効果的です。"}], "role": "assistant"}}, "stopReason": "end_turn", "usage": {"inputTokens": 13, "outputTokens": 224, "totalTokens": 237, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+2026-12-11T04:30:43.039000+00:00 2026/12/11/[$LATEST]1b7d89df99b24ca1b4b2248fb6d22292 REPORT RequestId: bef9bc76-856d-4e09-8010-998cedfc0414   Duration: 6253.61 ms    Billed Duration: 6615 ms        Memory Size: 128 MB     Max Memory Used: 92 MB  Init Duration: 361.39 ms
 
 ```
 
